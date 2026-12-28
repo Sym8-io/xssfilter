@@ -4,6 +4,7 @@ is, unless otherwise specified, released under the MIT licence as follows:
 ----- begin license block -----
 
 Copyright 2011-2016 Symphony CMS Community (https://github.com/symphonycms/xssfilter/graphs/contributors)
+Copyright since 2026 Sym8
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
